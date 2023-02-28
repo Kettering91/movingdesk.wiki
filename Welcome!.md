@@ -49,3 +49,8 @@ An ultrasonic sensor detects a change in the distance from the floor to the tabl
 
 # Pictures
 
+![movingdesk_pic1](https://github.com/Kettering91/movingdesk/blob/main/pictures/pic_1.jpg)
+
+![movingdesk_pic2](https://github.com/Kettering91/movingdesk/blob/main/pictures/pic_2.jpg)
+
+![movingdesk_pic3](https://github.com/Kettering91/movingdesk/blob/main/pictures/pic_3.jpg)
