@@ -6,6 +6,14 @@ This project was successfully launched thanks to the projects of https://github.
 
 Made by M.G.
 
+# Introduction
+
+With the help of the movingdesk, you are reminded to switch between the sitting and standing postures. Experts agree that sitting and standing for too long is bad for your health. A mixture of 50 percent sitting and standing would then be a good balance. To avoid having to check this myself, I have developed the moving desk. This shows the current sitting or standing time and gives a warning at 45 minutes. This warning is a red light in the display.
+
+# Hardware and Software
+
+An ultrasonic sensor detects a change in the distance from the floor to the tabletop to which the movingdesk is attached. This table top must be adjustable in height. If the table top changes by at least 200 millimeters, a movement is detected and the time is reset. A Pi Pico is programmed with Mircopython. A good tool to run the software is Thonny. First you have to load the appropriate "operating system" on the Pico. This operating system must contain the required libraries. Once the PI Pico is configured, the software can be uploaded.
+
 # BOM
 
 1 x 1.28inch LCD Module with connector
