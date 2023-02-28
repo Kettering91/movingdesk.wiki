@@ -46,3 +46,6 @@ An ultrasonic sensor detects a change in the distance from the floor to the tabl
 | GP20   | Echo  | HC-SR04 |
 | GP21   | Trig | HC-SR04 |
 | 3V3    | Vcc  | HC-SR04 |
+
+# Pictures
+
